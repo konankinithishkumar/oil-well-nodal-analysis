@@ -1,0 +1,13 @@
+parameter,value,oil_rate_stbd,bottomhole_pressure_psia,intersections,is_base_case,pressure_residual_psi,invalid_vlp_samples,status
+Tubing ID (in),1.995,1022.367789381028,1321.8833647021654,1,False,0.0,0,downward crossing
+Tubing ID (in),2.441,1111.1816899485245,1087.8866774902742,1,True,-2.2737367544323206e-13,0,downward crossing
+Tubing ID (in),2.992,1152.0146361150844,966.6792293025643,1,False,1.1823431123048067e-11,0,downward crossing
+Tubing ID (in),3.476,1162.846064960151,932.6434946906382,1,False,3.069544618483633e-12,0,downward crossing
+Reservoir pressure (psia),2200,740.6691160755511,991.4280660024717,1,False,-4.547473508864641e-13,0,downward crossing
+Reservoir pressure (psia),2600,929.1621355260073,1035.779259167282,1,False,3.637978807091713e-12,0,downward crossing
+Reservoir pressure (psia),3000,1111.1816899485245,1087.8866774902742,1,True,-2.2737367544323206e-13,0,downward crossing
+Reservoir pressure (psia),3200,1200.6132692898077,1116.098337413015,1,False,6.821210263296962e-13,0,downward crossing
+Wellhead pressure (psia),100,1133.102668063449,1024.1230426134032,1,False,-2.2737367544323206e-13,0,downward crossing
+Wellhead pressure (psia),150,1111.1816899485245,1087.8866774902742,1,True,-2.2737367544323206e-13,0,downward crossing
+Wellhead pressure (psia),250,1059.6448102629238,1227.835598107666,1,False,-6.821210263296962e-12,0,downward crossing
+Wellhead pressure (psia),400,971.1163847141546,1443.263209014213,1,False,-8.481038094032556e-11,0,downward crossing
